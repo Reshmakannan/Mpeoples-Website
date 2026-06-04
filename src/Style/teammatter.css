@@ -152,7 +152,8 @@
 @media (max-width: 768px) {
 
   .teammatter-section {
-    padding: 44px 20px 60px; /* balanced spacing */
+    padding: 20px; /* balanced spacing */
+    width: auto; /* allow full width on mobile */
   }
 
   .teammatter-container {

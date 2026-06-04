@@ -22,13 +22,19 @@ function Hero() {
         <p className="sub-text">Empowering Businesses with MPeoples</p>
 
         <div className="button-group">
-          <button className="btn primary-btn">
-            Start your project <FiArrowUpRight className="icon" />
-          </button>
-
-          <button className="btn secondary-btn">
-            Book a free call <FiPhone className="icon" />
-          </button>
+          <a href="#contactsec">
+            <button className="btn primary-btn">
+              Start your project <FiArrowUpRight className="icon" />
+            </button>
+          </a>
+          <a
+            href="tel:+919876543210"
+            style={{ textDecoration: "none", border: "none" }}
+          >
+            <button className="btn secondary-btn">
+              Book a free call <FiPhone className="icon" />
+            </button>
+          </a>
         </div>
 
         <img src={skyline} alt="skyline" className="bottom-svg" />

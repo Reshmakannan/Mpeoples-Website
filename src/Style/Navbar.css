@@ -1,13 +1,12 @@
-/* ── Navbar ── */
+/* ─────────────────────────────────────────
+   NAVBAR
+───────────────────────────────────────── */
 .navbar {
   position: fixed;
   top: 0;
   width: 100%;
-
   background: transparent;
-
   border-bottom: none;
-
   display: flex;
   justify-content: center;
   z-index: 1000;
@@ -24,21 +23,21 @@
   justify-content: space-between;
 }
 
-/* ── Navbar logo — transitions to white when overlay opens ── */
+/* Logo — transitions to white when overlay opens */
 .logo {
   width: 50px;
   height: 49px;
   object-fit: contain;
   transition: filter 0.45s ease;
-
 }
 
-/* white filter matches the overlay open timing */
 .logo--white {
   filter: brightness(0) invert(1);
 }
 
-/* ── MENU button ── */
+/* ─────────────────────────────────────────
+   MENU BUTTON
+───────────────────────────────────────── */
 .menu-box {
   height: 44px;
   padding: 0 16px;
@@ -72,83 +71,16 @@
   display: block;
 }
 
-/* ── CLOSE button ── */
-.close-box {
-  position: absolute;
-  top: 28px;
-  right: 99px;
-  height: 44px;
-  padding: 0 16px;
-  background: #2f2f2f;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  cursor: pointer;
-  z-index: 10000;
-  user-select: none;
-}
-
-.close-icon {
-  width: 16px;
-  height: 16px;
-  position: relative;
-  flex-shrink: 0;
-}
-
-.close-icon span {
-  position: absolute;
-  width: 100%;
-  height: 2px;
-  background: #ffffff;
-  top: 50%;
-  left: 0;
-  display: block;
-}
-
-.close-icon span:first-child {
-  transform: translateY(-50%) rotate(45deg);
-}
-
-.close-icon span:last-child {
-  transform: translateY(-50%) rotate(-45deg);
-}
-
-.overlay-logo {
-  position: absolute;
-  top: 28px;
-  left: 99px;
-  width: 58.93px;
-  height: 49px;
-  object-fit: contain;
-  z-index: 10000;
-  filter: brightness(0) invert(1);
-  opacity: 0;
-  animation: logoFadeIn 0.45s cubic-bezier(0.4, 0, 0.2, 1) 0.15s forwards;
-}
-
-@keyframes logoFadeIn {
-  from {
-    opacity: 0;
-    filter: brightness(1) invert(0);
-    /* original blue color */
-  }
-
-  to {
-    opacity: 1;
-    filter: brightness(0) invert(1);
-    /* pure white */
-  }
-}
-
+/* ─────────────────────────────────────────
+   OVERLAY — FULL SCREEN
+───────────────────────────────────────── */
 .menu-overlay {
   position: fixed;
   inset: 0;
- background: linear-gradient(90deg, #158CBE 0%, #073270 100%);
-
+  background: linear-gradient(135deg, #158cbe 0%, #073270 100%);
   z-index: 9999;
   display: flex;
-  align-items: flex-start;
-  justify-content: center;
+  flex-direction: column;
   overflow: hidden;
   animation: slideDown 0.45s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
@@ -177,17 +109,99 @@
   }
 }
 
-/* ── Inner layout ── */
+/* ─────────────────────────────────────────
+   OVERLAY TOP BAR
+───────────────────────────────────────── */
+.overlay-topbar {
+  width: 100%;
+  max-width: 1440px;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 99px 0 99px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10000;
+}
+
+.overlay-logo {
+  width: 50px;
+  height: 49px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0;
+  animation: logoFadeIn 0.45s cubic-bezier(0.4, 0, 0.2, 1) 0.15s forwards;
+}
+
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CLOSE button — now inside topbar, no absolute positioning needed */
+.close-box {
+  height: 44px;
+  padding: 0 16px;
+  background: #2f2f2f;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.close-icon {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.close-icon span {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #ffffff;
+  top: 50%;
+  left: 0;
+  display: block;
+}
+
+.close-icon span:first-child {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.close-icon span:last-child {
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+/* ─────────────────────────────────────────
+   OVERLAY INNER LAYOUT
+───────────────────────────────────────── */
 .overlay-inner {
   width: 100%;
   max-width: 1440px;
+  align-self: center;
   display: flex;
   gap: 60px;
-  padding: 110px 99px 48px 99px;
+  padding: 40px 99px 48px 99px;
   box-sizing: border-box;
+  flex: 1;
+  overflow-y: auto;
 }
 
-/* ── Left link columns ── */
+/* ─────────────────────────────────────────
+   LINK COLUMNS (LEFT)
+───────────────────────────────────────── */
 .overlay-links {
   display: flex;
   gap: 100px;
@@ -205,6 +219,8 @@
   font-weight: 700;
   margin: 0 0 18px 0;
   letter-spacing: 0.3px;
+  opacity: 0;
+  animation: fadeUp 0.4s ease forwards;
 }
 
 .second-title {
@@ -227,20 +243,84 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  transition: color 0.2s;
+  transition: color 0.2s ease;
+  opacity: 0;
+  animation: fadeUp 0.4s ease forwards;
+}
+
+/* Stagger animation delays for links */
+.link-column ul li:nth-child(1) {
+  animation-delay: 0.10s;
+}
+
+.link-column ul li:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.link-column ul li:nth-child(3) {
+  animation-delay: 0.20s;
+}
+
+.link-column ul li:nth-child(4) {
+  animation-delay: 0.25s;
+}
+
+.link-column ul li:nth-child(5) {
+  animation-delay: 0.30s;
+}
+
+.link-column ul li:nth-child(6) {
+  animation-delay: 0.35s;
+}
+
+.link-column ul li:nth-child(7) {
+  animation-delay: 0.40s;
+}
+
+.col-title:nth-of-type(1) {
+  animation-delay: 0.08s;
+}
+
+.col-title:nth-of-type(2) {
+  animation-delay: 0.22s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .link-column ul li::before {
   content: "•";
   color: rgba(255, 255, 255, 0.45);
   font-size: 11px;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
 }
 
 .link-column ul li:hover {
-  color: #ffffff;
+  color: #f7df1e;
 }
 
-/* ── Right panel ── */
+.link-column ul li:active {
+  color: #f7df1e;
+}
+
+.link-column ul li:hover::before,
+.link-column ul li:active::before {
+  color: #f7df1e;
+}
+
+/* ─────────────────────────────────────────
+   RIGHT PANEL
+───────────────────────────────────────── */
 .overlay-right {
   width: 360px;
   flex-shrink: 0;
@@ -263,7 +343,6 @@
   margin: 0;
 }
 
-/* ── 3 award images ── */
 .awards-row {
   display: flex;
   gap: 10px;
@@ -282,39 +361,21 @@
   margin: 0;
 }
 
-/* 🔹 Hover + Click (active) color */
-.link-column ul li {
-  transition: color 0.25s ease;
-}
-
-/* Hover */
-.link-column ul li:hover {
-  color: #F7DF1E;
-; /* professional soft yellow */
-}
-
-/* Click (active state) */
-.link-column ul li:active {
-  color:  #F7DF1E;
-;
-}
-
-/* Optional: bullet color also changes */
-.link-column ul li:hover::before,
-.link-column ul li:active::before {
-  color:#F7DF1E;
-;
-}
-
+/* ─────────────────────────────────────────
+   RESPONSIVE — 1024px (tablet landscape)
+───────────────────────────────────────── */
 @media (max-width: 1024px) {
-
   .navbar-container {
     padding: 0 60px;
     height: 90px;
   }
 
+  .overlay-topbar {
+    padding: 24px 60px 0 60px;
+  }
+
   .overlay-inner {
-    padding: 100px 60px 40px 60px;
+    padding: 36px 60px 40px 60px;
     gap: 40px;
   }
 
@@ -329,49 +390,50 @@
   .team-photo {
     height: 180px;
   }
-
-  .close-box {
-    right: 60px;
-  }
-
-  .overlay-logo {
-    left: 60px;
-  }
 }
 
-
+/* ─────────────────────────────────────────
+   RESPONSIVE — 768px (tablet portrait)
+───────────────────────────────────────── */
 @media (max-width: 768px) {
-
   .navbar-container {
-    padding: 0 40px;
-    height: 80px;
+    padding: 0 32px;
+    height: 72px;
   }
 
   .menu-text {
     font-size: 13px;
   }
 
-  /* ── OVERLAY ── */
+  /* Overlay scrolls naturally */
   .menu-overlay {
     overflow-y: auto;
   }
 
-  .overlay-inner {
-    flex-direction: column;
-    padding: 100px 40px 40px 40px;
-    gap: 30px;
+  .overlay-topbar {
+    padding: 20px 32px 0 32px;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(135deg, #158cbe 0%, #073270 100%);
+    z-index: 10000;
   }
 
-  /* ── REMOVE RIGHT PANEL ── */
+  .overlay-inner {
+    flex-direction: column;
+    padding: 32px 32px 48px 32px;
+    gap: 0;
+  }
+
+  /* Hide right panel */
   .overlay-right {
     display: none;
   }
 
-  /* ── SIDE BY SIDE GRID ── */
+  /* Two columns side by side */
   .overlay-links {
     display: grid;
-    grid-template-columns: 1fr 1fr;  /* SIDE BY SIDE */
-    gap: 40px 60px;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 48px;
     width: 100%;
   }
 
@@ -380,12 +442,12 @@
   }
 
   .col-title {
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 14px;
   }
 
   .second-title {
-    margin-top: 22px;
+    margin-top: 28px;
   }
 
   .link-column ul {
@@ -396,40 +458,32 @@
     font-size: 14px;
     line-height: 1.5;
   }
-
-  /* ── CLOSE + LOGO ── */
-  .close-box {
-    right: 40px;
-    top: 24px;
-  }
-
-  .overlay-logo {
-    left: 40px;
-    top: 24px;
-  }
 }
 
+/* ─────────────────────────────────────────
+   RESPONSIVE — 425px (mobile)
+   KEY: single column, full-width, clean
+───────────────────────────────────────── */
 @media (max-width: 425px) {
-
   .navbar-container {
-    padding: 0 18px;
-    height: 70px;
+    padding: 0 20px;
+    height: 64px;
   }
 
   .logo {
-    width: 44px;
+    width: 40px;
     height: auto;
   }
 
   .menu-box {
-    height: 36px;
-    padding: 0 10px;
+    height: 38px;
+    padding: 0 12px;
     gap: 8px;
   }
 
   .menu-text {
     font-size: 11px;
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
   }
 
   .menu-icon {
@@ -437,64 +491,154 @@
     height: 10px;
   }
 
-  /* ── OVERLAY ── */
+  /* Overlay: flex column, scrollable */
   .menu-overlay {
     flex-direction: column;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .overlay-topbar {
+    padding: 18px 20px 0 20px;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(135deg, #158cbe 0%, #073270 100%);
+    z-index: 10000;
+    padding-bottom: 0;
+  }
+
+  .overlay-logo {
+    width: 36px;
+    height: auto;
+  }
+
+  .close-box {
+    height: 38px;
+    padding: 0 12px;
+    gap: 8px;
   }
 
   .overlay-inner {
     flex-direction: column;
-    padding: 80px 16px 30px 16px;
-    gap: 24px;
+    padding: 28px 20px 48px 20px;
+    gap: 0;
+    overflow-y: visible;
   }
 
-  /* ── REMOVE RIGHT PANEL ── */
+  /* Hide right panel */
   .overlay-right {
     display: none;
   }
 
-  /* ── GRID LAYOUT FOR COLUMNS ── */
+  /*
+   * MOBILE KEY CHANGE:
+   * Single stacked column — no cramped grid.
+   * Groups sit one after another, full width.
+   */
   .overlay-links {
-    display: grid;
-    grid-template-columns: 1fr 1fr; /* SIDE BY SIDE */
-    gap: 24px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
     width: 100%;
   }
 
   .link-column {
     width: 100%;
+    padding-bottom: 4px;
+  }
+
+  /* Horizontal divider between the two link-column blocks */
+  .link-column+.link-column {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 28px;
+    margin-top: 28px;
   }
 
   .col-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 14px;
+  }
+
+  .second-title {
+    margin-top: 24px;
+  }
+
+  .link-column ul {
+    gap: 0;
+  }
+
+  /* Each nav item: full-width tap target with bottom border */
+  .link-column ul li {
     font-size: 16px;
-    margin-bottom: 12px;
+    font-weight: 500;
+    color: #ffffff;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    letter-spacing: 0.2px;
+  }
+
+  /* Replace bullet with arrow on mobile */
+  .link-column ul li::before {
+    display: none;
+  }
+
+  .link-column ul li::after {
+    content: "›";
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 20px;
+    line-height: 1;
+    transition: color 0.2s ease, transform 0.2s ease;
+  }
+
+  .link-column ul li:hover::after,
+  .link-column ul li:active::after {
+    color: #f7df1e;
+    transform: translateX(3px);
+  }
+
+  .link-column ul li:last-child {
+    border-bottom: none;
+  }
+
+  .link-column ul li:hover,
+  .link-column ul li:active {
+    color: #f7df1e;
+  }
+}
+
+/* ─────────────────────────────────────────
+   LANDSCAPE MOBILE (height < 500px)
+───────────────────────────────────────── */
+@media (max-height: 500px) and (max-width: 768px) {
+  .overlay-topbar {
+    position: sticky;
+    top: 0;
+  }
+
+  .overlay-inner {
+    padding-top: 20px;
+    padding-bottom: 32px;
+  }
+
+  .col-title {
+    font-size: 14px;
+    margin-bottom: 10px;
   }
 
   .second-title {
     margin-top: 18px;
   }
 
-  .link-column ul {
-    gap: 8px;
-  }
-
   .link-column ul li {
-    font-size: 12.5px;
-    line-height: 1.4;
-  }
-
-  /* ── CLOSE + LOGO ── */
-  .close-box {
-    right: 14px;
-    top: 14px;
-    height: 36px;
-    padding: 0 10px;
-  }
-
-  .overlay-logo {
-    left: 14px;
-    top: 14px;
-    width: 42px;
+    font-size: 13px;
+    padding: 9px 0;
   }
 }

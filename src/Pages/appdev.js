@@ -3,8 +3,8 @@ import "../Style/appdev.css";
 
 import mpeoplesLogo from "../assets/Vector.png";
 import bgImage from "../assets/uiuxbg.png";
-import trapLeft from "../assets/left-corner.png";   
-import trapRight from "../assets/right-corner.png"; 
+import trapLeft from "../assets/left-corner.png";
+import trapRight from "../assets/right-corner.png";
 
 import ServicesSection from "../components/appservices";
 import ProcessSection from "../components/appdevprocess";
@@ -25,11 +25,11 @@ function AppdevPage() {
         className="appdev-page"
         style={{ backgroundImage: `url(${bgImage})` }}
       >
-         <img src={trapLeft} alt="" className="trap-left" />
+        <img src={trapLeft} alt="" className="trap-left" />
 
         {/* Right trapezoid */}
         <img src={trapRight} alt="" className="trap-right" />
-        
+
         <div className="appdev-overlay">
           <img src={mpeoplesLogo} alt="MPeoples Logo" className="appdev-logo" />
 
@@ -38,12 +38,11 @@ function AppdevPage() {
           </h1>
 
           <p className="appdev-description">
-          At MPeoples, we create high-performance mobile applications with intuitive design, seamless functionality, and scalable technology to help businesses connect with users and grow in the digital world.
+            At MPeoples, we create high-performance mobile applications with intuitive design, seamless functionality, and scalable technology to help businesses connect with users and grow in the digital world.
           </p>
-
-          <button className="appdev-btn">
+          <a href="tel:+919876543210" className="appdev-btn">
             Let’s Build Together <span>↗</span>
-          </button>
+          </a>
         </div>
       </section>
 
@@ -51,11 +50,11 @@ function AppdevPage() {
       <ServicesSection />
       <ProcessSection />
       <FutureSection />
-      <MobileAppTrends/>
+      <MobileAppTrends />
       <AppBenefits />
       <DevStack />
       <FormsSection />
-      <DoubtsSection  />
+      <DoubtsSection />
       <FeedbackSection />
       <PageFooter />
     </>

@@ -287,6 +287,7 @@ body {
     margin-bottom: 8px;
     text-align: center;
     padding-right: 16px;
+    text-align: left;
   }
 
   .web-services-subtext {
@@ -295,6 +296,7 @@ body {
     margin-bottom: 18px;
     text-align: center;
     padding-right: 16px;
+    text-align: left;
   }
 
   .web-services-grid {

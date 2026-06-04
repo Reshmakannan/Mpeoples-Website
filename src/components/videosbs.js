@@ -4,6 +4,7 @@ import "../Style/videosbs.css";
 import inventory from "../assets/intern_1 2.png";
 import trapLeft from "../assets/left-corner.png";
 import trapRight from "../assets/right-corner.png";
+import LetsBuild from "./LetsBuild";
 
 const services = [
   {
@@ -79,7 +80,7 @@ export default function videosbsServices() {
         {/* CTA */}
         <div className="hwd-cta">
           <button className="videohwd-btn-primary">
-            Let's Build Together ↗
+            <LetsBuild /> ↗
           </button>
 
           <button className="videohwd-btn-ghost">Free Consultation ↗</button>

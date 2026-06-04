@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600&display=swap');
+
 .home {
   display: flex;
   flex-direction: column;
@@ -19,8 +20,8 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 320px;   
-  object-fit: cover; 
+  height: 320px;
+  object-fit: cover;
   z-index: 0;
 }
 
@@ -93,7 +94,7 @@
 }
 
 .primary-btn {
- background: linear-gradient(90deg, #072E6D 0%, #168FC0 100%);
+  background: linear-gradient(90deg, #072E6D 0%, #168FC0 100%);
   color: #fff;
 }
 
@@ -121,17 +122,19 @@
   /* --- Bottom SVG --- */
   .bottom-svg {
     height: 245px;
-    position: relative;   
+    position: relative;
     bottom: auto;
     left: auto;
     display: block;
-    margin-top: -20px;    /* pull SVG up to close the gap           */
+    margin-top: -20px;
+    /* pull SVG up to close the gap           */
     z-index: 0;
   }
 
   /* --- Container: remove min-height so it wraps content tightly --- */
   .home-container {
-    min-height: unset;    /* ← KEY FIX: no more forced full-viewport height */
+    min-height: unset;
+    /* ← KEY FIX: no more forced full-viewport height */
     padding-top: 100px;
     padding-left: 24px;
     padding-right: 24px;
@@ -179,7 +182,8 @@
     flex-wrap: wrap;
     justify-content: center;
     padding: 0 16px;
-    padding-bottom: 40px; /* breathing room above the SVG */
+    padding-bottom: 40px;
+    /* breathing room above the SVG */
   }
 
   /* --- Buttons --- */
@@ -204,11 +208,13 @@
     padding-top: 88px;
     padding-left: 20px;
     padding-right: 20px;
+    text-align: left;
   }
 
   .home-logo {
     width: 140px;
-    margin-bottom: 20px;
+    margin: initial;
+    margin-bottom: 10px;
   }
 
   .main-heading {
@@ -233,9 +239,11 @@
   .button-group {
     margin-top: 18px;
     align-items: center;
+    flex-direction: row;
     gap: 12px;
     padding: 0;
     padding-bottom: 32px;
+    justify-content: flex-start;
   }
 
   .btn {
@@ -257,22 +265,27 @@
   /* --- Home wrapper --- */
   .home {
     min-height: auto;
-    padding-bottom: 0; /* 🔥 removed extra gap */
+    padding-bottom: 0;
+    /* 🔥 removed extra gap */
   }
 
   /* --- Container --- */
   .home-container {
-    padding-top: 60px;   /* slightly reduced */
+    padding-top: 80px;
+    /* slightly reduced */
     padding-left: 16px;
     padding-right: 16px;
-    padding-bottom: 10px; /* 🔥 reduced */
+    padding-bottom: 10px;
+    /* 🔥 reduced */
     min-height: auto;
+    text-align: left;
   }
 
   /* --- Logo --- */
   .home-logo {
     width: 110px;
     margin-bottom: 14px;
+    margin: initial;
   }
 
   /* --- Heading --- */
@@ -281,7 +294,8 @@
     line-height: 1.35;
     white-space: normal;
     word-break: break-word;
-    margin-bottom: 10px; /* 🔥 tighter */
+    margin-bottom: 10px;
+    /* 🔥 tighter */
   }
 
   /* --- Description --- */
@@ -303,7 +317,8 @@
     flex-direction: column;
     gap: 8px;
     padding: 0;
-    padding-bottom: 8px; /* 🔥 reduced */
+    padding-bottom: 8px;
+    /* 🔥 reduced */
   }
 
   .btn {

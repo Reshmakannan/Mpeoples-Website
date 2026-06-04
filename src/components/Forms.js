@@ -23,7 +23,7 @@ function ContactSection() {
   };
 
   return (
-    <section className="contact-section">
+    <section className="contact-section" id="contactsec">
       {/* Hero text */}
       <div className="contact-hero">
         <h1 className="contact-title">Let's Build Something That Matters</h1>
@@ -50,7 +50,7 @@ function ContactSection() {
               business. You can also request for free custom quote if the scope
               of work is clear.
             </p>
-            <button className="whatsapp-btn"> 
+            <button className="whatsapp-btn">
               <svg
                 className="wa-icon"
                 viewBox="0 0 32 32"
@@ -188,27 +188,34 @@ function ContactSection() {
           </div>
 
           <div className="form-actions">
-            <button type="submit" className="btn-primary">
-              Start Your Project
-            </button>
-            <button type="button" className="btn-consultation">
-              Free consultation
-              <span className="arrow-circle">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M7 17L17 7M17 7H7M17 7V17"
-                    stroke="white"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </span>
-            </button>
+            <a href="#contactsec">
+              <button type="submit" className="btn-primary">
+                Start Your Project
+              </button>
+            </a>
+            <a
+              href="tel:+919876543210"
+              style={{ textDecoration: "none", border: "none" }}
+            >
+              <button type="button" className="btn-consultation">
+                Free consultation
+                <span className="arrow-circle">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7 17L17 7M17 7H7M17 7V17"
+                      stroke="white"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
+              </button>
+            </a>
           </div>
         </form>
       </div>

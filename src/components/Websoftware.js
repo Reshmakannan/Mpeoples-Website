@@ -4,6 +4,7 @@ import "../Style/Websoftware.css";
 import card1Corner from "../assets/card1-corner.png";
 import card2Corner from "../assets/card2-corner.png";
 import card3Corner from "../assets/card3-corner.png";
+import LetsBuild from "./LetsBuild";
 
 const cardData = [
   {
@@ -56,7 +57,7 @@ function Websoftware() {
         </div>
 
         <div className="ws-footer">
-          <button className="ws-btn">Let's Build Together ↗</button>
+          <button className="ws-btn"><LetsBuild /> ↗</button>
           <div className="ws-consult">
             <span>Free consultation</span>
             <div className="ws-arrow">↗</div>

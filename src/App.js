@@ -19,6 +19,10 @@ import TeamPage from "./Pages/team";
 import BlogsPage from "./Pages/blogs";
 import CareerPage from "./Pages/career";
 
+import TermsPage from "./Pages/TermsPage";
+import PrivacyPage from "./Pages/PrivacyPage";
+import PaymentPolicy from "./Pages/PaymentPolicy";
+
 // ✅ ADD THIS (NEW PAGE)
 import JobDetails from "./components/jobdetails";
 
@@ -81,7 +85,9 @@ function AppContent() {
         <Route path="/team-page" element={<TeamPage />} />
         <Route path="/blogs-page" element={<BlogsPage />} />
         <Route path="/career-page" element={<CareerPage />} />
-
+        <Route path="/termsandconditions/" element={<TermsPage />} />
+        <Route path="/privacypolicy/" element={<PrivacyPage />} />
+        <Route path="/paymentpolicy/" element={<PaymentPolicy />} />
         {/* ✅ NEW ROUTE FOR APPLY BUTTON */}
         <Route path="/job-details/:role" element={<JobDetails />} />
       </Routes>

@@ -228,13 +228,15 @@
   .mt-right {
     width: 100%;
     gap: 22px;
-    text-align: center;
+    text-align: left;
     align-items: center;
   }
 
   .mt-heading {
     font-size: 28px;
     line-height: 1.2;
+    display: flex;
+    align-self: flex-start;
   }
 
   /* ── QUOTE ── */
@@ -243,19 +245,19 @@
   }
 
   /* REMOVE QUOTATION MARKS */
-.mt-quote-open,
-.mt-quote-close {
-  display: none;
-}
+  .mt-quote-open,
+  .mt-quote-close {
+    display: none;
+  }
 
-/* REMOVE EXTRA SPACE AFTER REMOVING */
-.mt-quote-block {
-  padding-left: 0;
-}
+  /* REMOVE EXTRA SPACE AFTER REMOVING */
+  .mt-quote-block {
+    padding-left: 0;
+  }
 
-.mt-quote-text {
-  margin: 0;
-}
+  .mt-quote-text {
+    margin: 0;
+  }
 
   .mt-quote-text {
     font-size: 14px;
@@ -266,6 +268,7 @@
   .mt-cta {
     justify-content: center;
     gap: 12px;
+    align-self: flex-start;
   }
 
   .mt-cta-text {
@@ -326,8 +329,8 @@
   .mt-right {
     width: 100%;
     gap: 18px;
-    text-align: center;
-    align-items: center;
+    text-align: left;
+    align-items: flex-start;
   }
 
   .mt-heading {

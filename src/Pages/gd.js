@@ -3,8 +3,8 @@ import "../Style/gd.css";
 
 import mpeoplesLogo from "../assets/Vector.png";
 import bgImage from "../assets/uiuxbg.png";
-import trapLeft from "../assets/left-corner.png";   
-import trapRight from "../assets/right-corner.png"; 
+import trapLeft from "../assets/left-corner.png";
+import trapRight from "../assets/right-corner.png";
 
 
 import ServicesSection from "../components/Gdservices";
@@ -27,11 +27,11 @@ function GdPage() {
         className="gd-page"
         style={{ backgroundImage: `url(${bgImage})` }}
       >
-         <img src={trapLeft} alt="" className="trap-left" />
+        <img src={trapLeft} alt="" className="trap-left" />
 
         {/* Right trapezoid */}
         <img src={trapRight} alt="" className="trap-right" />
-        
+
         <div className="gd-overlay">
           <img src={mpeoplesLogo} alt="MPeoples Logo" className="gd-logo" />
 
@@ -40,12 +40,13 @@ function GdPage() {
           </h1>
 
           <p className="gd-description">
-           At MPeoples, we create impactful graphic designs that clearly communicate your brand message. Our creative visuals help businesses attract attention, engage audiences, and strengthen their brand presence.
+            At MPeoples, we create impactful graphic designs that clearly communicate your brand message. Our creative visuals help businesses attract attention, engage audiences, and strengthen their brand presence.
           </p>
-
-          <button className="gd-btn">
-            Let’s Build Together <span>↗</span>
-          </button>
+          <a href="#contactsec">
+            <button className="gd-btn">
+              Let’s Build Together <span>↗</span>
+            </button>
+          </a>
         </div>
       </section>
 

@@ -183,18 +183,26 @@ export default function Appdesign() {
             {/* BUTTONS */}
 
             <div className="appdevprocess-cta">
+              <a
+                href="tel:+919876543210"
+                className="appdevprocess-btn-ghost"
+              >
+                <button className="appdevprocess-btn-primary">
+                  Let's Build Together ↗
+                </button>
+              </a>
+              <a
+                href="tel:+919876543210"
+                className="appdevprocess-btn-ghost"
+              >
+                <button className="appdevprocess-btn-ghost">
+                  Free consultation
 
-              <button className="appdevprocess-btn-primary">
-                Let's Build Together ↗
-              </button>
-
-              <button className="appdevprocess-btn-ghost">
-                Free consultation
-
-                <span className="appdevprocess-arrow-icon">
-                  ↗
-                </span>
-              </button>
+                  <span className="appdevprocess-arrow-icon">
+                    ↗
+                  </span>
+                </button>
+              </a>
 
             </div>
 
@@ -210,11 +218,10 @@ export default function Appdesign() {
                 key={currentStep}
                 src={stepsData[currentStep].image}
                 alt={stepsData[currentStep].title}
-                className={`appdevprocess-moving-image ${
-                  direction === "next"
-                    ? "appdevprocess-slide-left"
-                    : "appdevprocess-slide-right"
-                }`}
+                className={`appdevprocess-moving-image ${direction === "next"
+                  ? "appdevprocess-slide-left"
+                  : "appdevprocess-slide-right"
+                  }`}
               />
 
             </div>

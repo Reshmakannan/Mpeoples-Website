@@ -17,19 +17,19 @@ const offices = [
     image: branchOfficeImg,
     title: "Branch Office",
     address: `MPeoples Business Solutions Pvt Ltd,\nNo 56/3-1 Ranga Nagar, 3rd Cross Street,\nSuramangalam, Salem-636005.`,
-  },
-  {
-    id: 3,
-    image: office3Img,
-    title: "Branch Office",
-    address: `MPeoples Business Solutions Pvt Ltd,\nNo 56/3-1 Ranga Nagar, 3rd Cross Street,\nSuramangalam, Salem-636005.`,
-  },
-  {
-    id: 4,
-    image: office4Img,
-    title: "Branch Office",
-    address: `MPeoples Business Solutions Pvt Ltd,\nNo 56/3-1 Ranga Nagar, 3rd Cross Street,\nSuramangalam, Salem-636005.`,
-  },
+  }
+  // {
+  //   id: 3,
+  //   image: office3Img,
+  //   title: "Branch Office",
+  //   address: `MPeoples Business Solutions Pvt Ltd,\nNo 56/3-1 Ranga Nagar, 3rd Cross Street,\nSuramangalam, Salem-636005.`,
+  // },
+  // {
+  //   id: 4,
+  //   image: office4Img,
+  //   title: "Branch Office",
+  //   address: `MPeoples Business Solutions Pvt Ltd,\nNo 56/3-1 Ranga Nagar, 3rd Cross Street,\nSuramangalam, Salem-636005.`,
+  // },
 ];
 
 function AddressSection() {

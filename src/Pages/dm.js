@@ -44,10 +44,9 @@ function DmPage() {
             search engine marketing and content promotion, our services boost
             online visibility, engagement, and conversions.
           </p>
-
-          <button className="dm-btn">
+          <a href="tel:+919876543210" className="dm-btn">
             Let’s Build Together <span>↗</span>
-          </button>
+          </a>
         </div>
       </section>
 

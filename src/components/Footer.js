@@ -145,8 +145,10 @@ const Footer = () => {
       <div className="footer-bottom">
         <span>2026 MPeoples</span>
         <div>
-          <a href="/terms">Terms</a>
-          <a href="/privacy">Privacy</a>
+          <a href="/termsandconditions/">Terms</a>
+          <a href="/privacypolicy/">Privacy</a>
+          <a href="/paymentpolicy/">Payment Policy</a>
+
         </div>
       </div>
 

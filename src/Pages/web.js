@@ -4,8 +4,8 @@ import "../Style/web.css";
 import mpeoplesLogo from "../assets/Vector.png";
 import bgImage from "../assets/uiuxbg.png";
 
-import trapLeft from "../assets/left-corner.png";   
-import trapRight from "../assets/right-corner.png"; 
+import trapLeft from "../assets/left-corner.png";
+import trapRight from "../assets/right-corner.png";
 
 import ServicesSection from "../components/Webservice";
 import SoftwareSection from "../components/Websoftware";
@@ -28,7 +28,7 @@ function WebPage() {
         style={{ backgroundImage: `url(${bgImage})` }}>
         <img src={trapLeft} alt="" className="trap-left" />
         <img src={trapRight} alt="" className="trap-right" />
-        
+
         <div className="web-overlay">
           <img src={mpeoplesLogo} alt="MPeoples Logo" className="web-logo" />
 
@@ -39,10 +39,12 @@ function WebPage() {
           <p className="web-description">
             At MPeoples, we develop powerful websites that combine clean code, great performance, and seamless user experiences to help your business grow online.
           </p>
-
-          <button className="web-btn">
+          <a href="tel:+919876543210" className="web-btn">
             Let’s Build Together <span>↗</span>
-          </button>
+          </a>
+          {/* <button className="web-btn">
+            Let’s Build Together <span>↗</span>
+          </button> */}
         </div>
       </section>
 
@@ -57,7 +59,7 @@ function WebPage() {
       <DoubtsSection />
       <ClientSection />
       <Pagefooter />
-      
+
     </>
   );
 }

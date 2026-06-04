@@ -1,3 +1,5 @@
+/* Footer.css */
+
 .footer {
   width: 100%;
   background: #0a0a0a;
@@ -57,7 +59,7 @@
 }
 
 /* ── Nav Cols ── */
-.footer-col h4.footer-col-heading {
+.footer-col h4 {
   font-size: 16px;
   font-weight: 700;
   color: #ffffff;
@@ -125,14 +127,14 @@
   flex-wrap: wrap;
 }
 
-.footer-newsletter-label {
+.footer-newsletter span {
   font-size: 14px;
   font-weight: 600;
   color: #ffffff;
   white-space: nowrap;
 }
 
-.footer-newsletter-form {
+.footer-newsletter div {
   display: flex;
   align-items: center;
   background: #1a1a1a;
@@ -143,7 +145,7 @@
   max-width: 420px;
 }
 
-.footer-email-input {
+.footer-newsletter input {
   flex: 1;
   background: transparent;
   border: none;
@@ -154,11 +156,11 @@
   font-family: 'Gilroy', sans-serif;
 }
 
-.footer-email-input::placeholder {
+.footer-newsletter input::placeholder {
   color: #555;
 }
 
-.footer-subscribe-btn {
+.footer-newsletter button {
   background: #1a1a1a;
   border: none;
   border-left: 1px solid #2e2e2e;
@@ -171,26 +173,8 @@
   transition: background 0.2s;
 }
 
-.footer-subscribe-btn:hover {
+.footer-newsletter button:hover {
   background: #2a2a2a;
-}
-
-/* ── Watermark ── */
-.footer-watermark {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px 0 0;
-  pointer-events: none;
-  user-select: none;
-}
-
-.footer-watermark-text {
-  font-size: clamp(60px, 12vw, 130px);
-  font-weight: 900;
-  color: #1a1a1a;
-  letter-spacing: -2px;
-  line-height: 1;
 }
 
 /* ── Bottom Bar ── */
@@ -204,18 +188,18 @@
   color: #555;
 }
 
-.footer-bottom-links {
+.footer-bottom div {
   display: flex;
   gap: 24px;
 }
 
-.footer-bottom-links a {
+.footer-bottom a {
   text-decoration: none;
   color: #555;
   transition: color 0.2s;
 }
 
-.footer-bottom-links a:hover {
+.footer-bottom a:hover {
   color: #ffffff;
 }
 
@@ -223,7 +207,6 @@
 /* ✅ 1024px */
 /* ============================= */
 @media (max-width: 1024px) {
-
   .footer {
     padding: 50px 40px 0;
   }
@@ -237,21 +220,19 @@
     max-width: 240px;
   }
 
-  .footer-newsletter-form {
+  .footer-newsletter div {
     max-width: 360px;
   }
 
-  .footer-bottom-links {
+  .footer-bottom div {
     gap: 18px;
   }
 }
-
 
 /* ============================= */
 /* ✅ 768px */
 /* ============================= */
 @media (max-width: 768px) {
-
   .footer {
     padding: 40px 24px 0;
   }
@@ -277,7 +258,7 @@
     gap: 16px;
   }
 
-  .footer-newsletter-form {
+  .footer-newsletter div {
     width: 100%;
     max-width: 100%;
   }
@@ -288,19 +269,17 @@
     text-align: center;
   }
 
-  .footer-bottom-links {
+  .footer-bottom div {
     flex-wrap: wrap;
     justify-content: center;
     gap: 14px;
   }
 }
 
-
 /* ============================= */
 /* ✅ 420px */
 /* ============================= */
 @media (max-width: 420px) {
-
   .footer {
     padding: 30px 16px 0;
   }
@@ -327,7 +306,7 @@
     width: 56px;
   }
 
-  .footer-col h4.footer-col-heading {
+  .footer-col h4 {
     font-size: 15px;
     margin-bottom: 12px;
   }
@@ -346,18 +325,14 @@
     height: 14px;
   }
 
-  .footer-newsletter-label {
+  .footer-newsletter span {
     font-size: 13px;
   }
 
-  .footer-email-input,
-  .footer-subscribe-btn {
+  .footer-newsletter input,
+  .footer-newsletter button {
     font-size: 12px;
     padding: 10px 12px;
-  }
-
-  .footer-watermark-text {
-    font-size: clamp(40px, 14vw, 70px);
   }
 
   .footer-bottom {
@@ -365,7 +340,7 @@
     padding: 14px 0 18px;
   }
 
-  .footer-bottom-links {
+  .footer-bottom div {
     gap: 10px;
   }
 }

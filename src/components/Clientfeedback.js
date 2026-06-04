@@ -5,44 +5,52 @@ import reactionIcon from "../assets/reaction.png";
 
 const feedbacks = [
   {
-    name: "Arjun Kannan",
-    handle: "@Seoways",
+    name: "Priya Sharma",
+    handle: "@BrightNest",
     message:
-      "The website redesign exceeded our expectations....... Clean UI, faster loading, and better conversions within weeks!",
+      "The new website gave our brand a completely fresh identity. The design feels premium, and customer inquiries have noticeably increased.",
     reply:
-      "That means a lot, Arjun! 🚀\n  Loved working on your project  excited to see your brand grow!",
+      "Thank you, Priya! ✨\nWe're thrilled the new experience is helping your business attract more customers.",
   },
   {
-    name: "Arjun Kannan",
-    handle: "@Seoways",
+    name: "Rahul Mehta",
+    handle: "@UrbanBuild",
     message:
-      "The website redesign exceeded our expectations....... Clean UI, faster loading, and better conversions within weeks!",
+      "Professional, responsive, and detail-oriented. The team delivered exactly what was promised and even suggested improvements we hadn't considered.",
     reply:
-      "That means a lot, Arjun! 🚀\n  Loved working on your project  excited to see your brand grow!",
+      "Appreciate the kind words, Rahul! 🙌\nIt was a pleasure collaborating and bringing your vision to life.",
   },
   {
-    name: "Arjun Kannan",
-    handle: "@Seoways",
+    name: "Sneha Reddy",
+    handle: "@EcoLiving",
     message:
-      "The website redesign exceeded our expectations....... Clean UI, faster loading, and better conversions within weeks!",
+      "Our website now loads much faster and looks fantastic on mobile devices. The entire process was smooth from start to finish.",
     reply:
-      "That means a lot, Arjun! 🚀\n  Loved working on your project  excited to see your brand grow!",
+      "Thanks, Sneha! 🚀\nWe're glad the performance and mobile experience are making a difference.",
   },
   {
-    name: "Arjun Kannan",
-    handle: "@Seoways",
+    name: "Vikram Patel",
+    handle: "@NextGenTech",
     message:
-      "The website redesign exceeded our expectations....... Clean UI, faster loading, and better conversions within weeks!",
+      "Exceptional work on both design and development. The attention to user experience has significantly improved engagement on our site.",
     reply:
-      "That means a lot, Arjun! 🚀\n  Loved working on your project  excited to see your brand grow!",
+      "Thank you, Vikram! 💡\nCreating intuitive user experiences is always our top priority.",
   },
   {
-    name: "Arjun Kannan",
-    handle: "@Seoways",
+    name: "Ananya Iyer",
+    handle: "@CraftHouse",
     message:
-      "The website redesign exceeded our expectations....... Clean UI, faster loading, and better conversions within weeks!",
+      "From concept to launch, everything was handled professionally. The final website perfectly reflects our brand personality.",
     reply:
-      "That means a lot, Arjun! 🚀\n  Loved working on your project  excited to see your brand grow!",
+      "We're grateful for your feedback, Ananya! 🎉\nSeeing your brand shine online is exactly what we aim for.",
+  },
+  {
+    name: "Karan Verma",
+    handle: "@ScaleWorks",
+    message:
+      "The communication throughout the project was excellent. Every milestone was delivered on time, and the quality exceeded expectations.",
+    reply:
+      "Thank you, Karan! 🤝\nClear communication and quality delivery are what we strive for every project.",
   },
 ];
 
