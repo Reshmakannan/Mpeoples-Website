@@ -285,6 +285,7 @@
   .cf-cards {
     max-width: 100%;
     gap: 14px;
+    flex-direction: column;
   }
 
   .cf-quote {

@@ -46,17 +46,17 @@ const AboutUsLeader = () => {
   return (
     <section className="leader-section">
       {/* TOP BLUE SECTION */}
-      <div className="leader-header">
+      {/* <div className="leader-header">
         <h2 className="leader-title">Leadership</h2>
         <p className="leader-subtitle">
           Our leaders go beyond guidance — they partner with clients to deliver
           the right solutions at the right time, combining expertise with real
           value and impact.
         </p>
-      </div>
+      </div> */}
 
       {/* LEADER GRID */}
-      <div className="leader-grid">
+      {/* <div className="leader-grid">
         {leaders.map((leader, index) => (
           <div className="leader-card" key={index}>
             <div className="leader-img-wrapper">
@@ -71,7 +71,7 @@ const AboutUsLeader = () => {
             )}
           </div>
         ))}
-      </div>
+      </div> */}
     </section>
   );
 };

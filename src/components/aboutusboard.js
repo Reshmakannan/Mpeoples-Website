@@ -33,7 +33,7 @@ const boardMembers = [
 const AboutUsBoard = () => {
   return (
     <section className="board-section">
-      <h2 className="board-title">Board members</h2>
+      {/* <h2 className="board-title">Board members</h2>
 
       <div className="board-grid">
         {boardMembers.map((member, index) => (
@@ -46,7 +46,7 @@ const AboutUsBoard = () => {
             <p className="board-role">{member.role}</p>
           </div>
         ))}
-      </div>
+      </div> */}
     </section>
   );
 };

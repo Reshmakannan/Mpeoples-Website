@@ -1,11 +1,12 @@
 import { useState, useRef, useEffect } from "react";
 import "../Style/Uiuxdesign.css";
 
-import swotImage       from "../assets/swot.png";
-import flowImage       from "../assets/flow.png";
+import swotImage from "../assets/swot.png";
+import flowImage from "../assets/flow.png";
 import wireframesImage from "../assets/wireframes.png";
-import dashboardImage  from "../assets/dashboard.png";
-import uxUiImage       from "../assets/ui-ux.png";
+import dashboardImage from "../assets/dashboard.png";
+import uxUiImage from "../assets/ui-ux.png";
+import LetsBuild from "./LetsBuild";
 
 const steps = [
   {
@@ -45,8 +46,8 @@ const TOTAL = steps.length;
 const mod = (n, m) => ((n % m) + m) % m;
 
 export default function UiuxDesignSection() {
-  const [active, setActive]           = useState(0);
-  const [slideDir, setSlideDir]       = useState("");
+  const [active, setActive] = useState(0);
+  const [slideDir, setSlideDir] = useState("");
   const [isAnimating, setIsAnimating] = useState(false);
   const timerRef = useRef(null);
 
@@ -78,10 +79,10 @@ export default function UiuxDesignSection() {
 
   useEffect(() => () => clearTimeout(timerRef.current), []);
 
-  const step  = steps[active];
-  const img0  = allImages[mod(active,     TOTAL)];
-  const img1  = allImages[mod(active + 1, TOTAL)];
-  const img2  = allImages[mod(active + 2, TOTAL)];
+  const step = steps[active];
+  const img0 = allImages[mod(active, TOTAL)];
+  const img1 = allImages[mod(active + 1, TOTAL)];
+  const img2 = allImages[mod(active + 2, TOTAL)];
   const animCls = isAnimating ? ` hwd-slide--${slideDir}` : "";
 
   return (
@@ -170,7 +171,8 @@ export default function UiuxDesignSection() {
       {/* ── CTA ── */}
       <div className="hwd-cta">
         <button className="hwd-btn-primary">
-          Let's Build Together <span className="hwd-icon-flat">↗</span>
+          <LetsBuild />
+          <span className="hwd-icon-flat">↗</span>
         </button>
         <button className="hwd-btn-ghost">
           Free consultation <span className="hwd-icon-circle">↗</span>

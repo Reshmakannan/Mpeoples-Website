@@ -50,14 +50,16 @@ function Navbar({ onNavigate }) {
         <div
           className={`menu-overlay ${closing ? "menu-overlay--closing" : ""}`}
         >
-          <img src={logo} alt="logo" className="overlay-logo" />
-
-          <div className="close-box" onClick={handleClose}>
-            <div className="close-icon">
-              <span></span>
-              <span></span>
+          {/* Top bar inside overlay */}
+          <div className="overlay-topbar">
+            <img src={logo} alt="logo" className="overlay-logo" />
+            <div className="close-box" onClick={handleClose}>
+              <div className="close-icon">
+                <span></span>
+                <span></span>
+              </div>
+              <span className="menu-text">CLOSE</span>
             </div>
-            <span className="menu-text">CLOSE</span>
           </div>
 
           <div className="overlay-inner">
@@ -75,7 +77,7 @@ function Navbar({ onNavigate }) {
                     App Development
                   </li>
                   <li onClick={() => handleNavigate("/saas-development")}>
-                    Saas Development
+                    SaaS Development
                   </li>
                   <li onClick={() => handleNavigate("/digital-marketing")}>
                     Digital Marketing
@@ -97,16 +99,15 @@ function Navbar({ onNavigate }) {
                   >
                     Look it
                   </li>
-
                   <li
                     onClick={() =>
                       window.open(
                         "https://play.google.com/store/apps/details?id=com.makkal.calendar",
-                        "_blank",
+                        "_blank"
                       )
                     }
                   >
-                    Makkal nalkattai
+                    Makkal Nalkattai
                   </li>
                   <li>HR Management</li>
                 </ul>
@@ -121,17 +122,27 @@ function Navbar({ onNavigate }) {
 
                 <h3 className="col-title second-title">Company</h3>
                 <ul>
-                  <li onClick={() => handleNavigate("/about-us")}>
-                    About Us
-                  </li>
+                  <li onClick={() => handleNavigate("/about-us")}>About Us</li>
                   <li onClick={() => handleNavigate("/team-page")}>Team</li>
-                  <li onClick={() => handleNavigate("/career-page")}>
-                    Career
+                  <li onClick={() => handleNavigate("/career-page")}>Career</li>
+                </ul>
+
+                <h3 className="col-title second-title">Terms & Policies</h3>
+                <ul>
+                  <li onClick={() => handleNavigate("/termsandconditions/")}>
+                    Terms of Service
+                  </li>
+                  <li onClick={() => handleNavigate("/privacypolicy/")}>
+                    Privacy Policy
+                  </li>
+                  <li onClick={() => handleNavigate("/paymentpolicy/")}>
+                    Payment Policy
                   </li>
                 </ul>
               </div>
             </div>
 
+            {/* Right panel — hidden on mobile via CSS */}
             <div className="overlay-right">
               <img src={teamPhoto} alt="Team" className="team-photo" />
               <p className="team-desc">

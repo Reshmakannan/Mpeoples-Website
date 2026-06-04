@@ -71,10 +71,15 @@ const DigitalWorks = () => {
       </div>
 
       <div className="dw-btn-wrap">
-        <button className="dw-btn">
-          Let's Build Together
-          <span className="dw-btn-icon">↗</span>
-        </button>
+        <a
+          href="tel:+919876543210"
+          className="appdevprocess-btn-ghost"
+        >
+          <button className="dw-btn">
+            Let's Build Together
+            <span className="dw-btn-icon">↗</span>
+          </button>
+        </a>
       </div>
     </section>
   );

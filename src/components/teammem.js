@@ -303,12 +303,12 @@ function TeamCard({ member }) {
 export default function TeamMem() {
   return (
     <section className="team-section">
-      <h2 className="team-heading">Meet our Team of creative experts</h2>
+      {/* <h2 className="team-heading">Meet our Team of creative experts</h2>
       <div className="team-grid">
         {teamMembers.map((member) => (
           <TeamCard key={member.id} member={member} />
         ))}
-      </div>
+      </div> */}
     </section>
   );
 }

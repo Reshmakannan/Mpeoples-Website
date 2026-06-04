@@ -35,7 +35,9 @@ const MeetTeam = () => {
           </div>
 
           <div className="mt-cta">
-            <span className="mt-cta-text">Meet Our Team</span>
+            <a href="/team-page" className="mt-cta-link">
+              <span className="mt-cta-text">Meet Our Team</span>
+            </a>
             <button className="mt-cta-btn">
               <img src={arrowIcon} alt="arrow" className="mt-arrow" />
             </button>

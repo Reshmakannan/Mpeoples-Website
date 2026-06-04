@@ -5,8 +5,8 @@ import "../Style/Uiuxdesign.css";
 
 import mpeoplesLogo from "../assets/Vector.png";
 import bgImage from "../assets/uiuxbg.png";
-import trapLeft from "../assets/left-corner.png";   
-import trapRight from "../assets/right-corner.png"; 
+import trapLeft from "../assets/left-corner.png";
+import trapRight from "../assets/right-corner.png";
 
 import ServicesSection from "../components/Uiuxservice";
 import DesignSection from "../components/Uiuxdesign";
@@ -17,6 +17,7 @@ import FormSection from "../components/Forms";
 import DoubtSection from "../components/Uiuxdoubts";
 import ClientSection from "../components/Clientfeedback";
 import FooterSection from "../components/Pagefooter";
+import LetsBuild from "../components/LetsBuild";
 
 function UIUXPage() {
   return (
@@ -46,7 +47,7 @@ function UIUXPage() {
           </p>
 
           <button className="uiux-btn">
-            Let's Build Together <span>↗</span>
+            <LetsBuild /> <span>↗</span>
           </button>
         </div>
       </section>

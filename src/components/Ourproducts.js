@@ -5,6 +5,9 @@ import lookit from "../assets/lookit.png";
 import makkal from "../assets/makkal.png";
 import hr from "../assets/lookit.png";
 import arrowIcon from "../assets/blue-arrow.png";
+import updatesIcon from "../assets/updates.webp";
+import dailyIcon from "../assets/routine.webp";
+import astroIcon from "../assets/astro.webp";
 
 const cards = [
   {
@@ -65,15 +68,21 @@ const ProductCards = () => {
               <div className="fan-area">
                 <div className="mini-card fc-daily">
                   <div className="mini-card-label">Daily Contents</div>
-                  <div className="mini-card-img"></div>
+                  <div className="mini-card-img">
+                    <img src="/assets/routine.webp" alt={card.title} />
+                  </div>
                 </div>
                 <div className="mini-card fc-updates">
                   <div className="mini-card-label">Updates</div>
-                  <div className="mini-card-img"></div>
+                  <div className="mini-card-img">
+                    <img src="/assets/updates.webp" alt={card.title} />
+                  </div>
                 </div>
                 <div className="mini-card fc-astro">
                   <div className="mini-card-label">Astrology</div>
-                  <div className="mini-card-img"></div>
+                  <div className="mini-card-img">
+                    <img src="/assets/astro.webp" alt={card.title} />
+                  </div>
                 </div>
               </div>
               <div className="folder-overlay">

@@ -11,6 +11,7 @@ import img2 from "../assets/gdworks-2.png";
 import img3 from "../assets/gdworks-3.png";
 import img4 from "../assets/gdworks-4.png";
 import img5 from "../assets/gdworks-5.png";
+import LetsBuild from "./LetsBuild";
 
 const images = [img1, img2, img3, img4, img5];
 const allSlides = [...images, ...images, ...images];
@@ -76,7 +77,7 @@ const GdWorks = () => {
 
       <div className="gdworks-btn-wrap">
         <button className="gdworks-btn">
-          Let's Build Together
+          <LetsBuild />
           <span className="gdworks-btn-icon">↗</span>
         </button>
       </div>

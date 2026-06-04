@@ -220,6 +220,7 @@
   .dm-overlay {
     margin-top: 0;
     max-width: 100%;
+    text-align: left;
   }
 
   .dm-logo {

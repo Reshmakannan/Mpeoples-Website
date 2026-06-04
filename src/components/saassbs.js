@@ -4,6 +4,7 @@ import "../Style/saassbs.css";
 import inventory from "../assets/intern_1 2.png";
 import trapLeft from "../assets/left-corner.png";
 import trapRight from "../assets/right-corner.png";
+import LetsBuild from "./LetsBuild";
 
 const services = [
   {
@@ -79,7 +80,7 @@ export default function SaassbsServices() {
         {/* CTA */}
         <div className="hwd-cta">
           <button className="saashwd-btn-primary">
-            Let's Build Together ↗
+            <LetsBuild /> ↗
           </button>
 
           <button className="saashwd-btn-ghost">Free Consultation ↗</button>

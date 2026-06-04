@@ -211,8 +211,9 @@
   /* ── ✅ CENTERED WATERMARK FIX ── */
   .pf-watermark {
     position: absolute;
-    bottom: 10px;              /* small lift */
-    left: 50%;
+    bottom: 10px;
+    /* small lift */
+    left: 40%;
     transform: translateX(-50%);
     display: flex;
     justify-content: center;
@@ -223,9 +224,11 @@
   }
 
   .pf-watermark-icon {
-    height: 145px;             /* balanced size */
+    height: 145px;
+    /* balanced size */
     width: auto;
-    max-width: 75%;            /* prevents overflow */
+    max-width: 75%;
+    /* prevents overflow */
     object-fit: contain;
     opacity: 0.65;
     filter: brightness(0) invert(0.18);
@@ -293,9 +296,9 @@
   /* ── ✅ WATERMARK FIX (FULL IMAGE VISIBLE) ── */
   .pf-watermark {
     position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    bottom: 0px;
+    left: 0%;
+    transform: translateX(0%);
     width: 100%;
     height: 100%;
     display: flex;
@@ -303,15 +306,19 @@
     align-items: flex-end;
     pointer-events: none;
     z-index: 1;
+
   }
 
   .pf-watermark-icon {
-    width: 65%;            /* controls full visibility */
-    max-height: 180px;     /* prevents overflow */
-    height: auto;          /* IMPORTANT for full image */
+    width: 65%;
+    /* controls full visibility */
+    max-height: 180px;
+    /* prevents overflow */
+    height: auto;
+    /* IMPORTANT for full image */
     object-fit: contain;
     opacity: 0.45;
-    filter: brightness(0) invert(0.15);
+    filter: brightness(0) invert(0.38);
   }
 
   .pf-watermark-text {
